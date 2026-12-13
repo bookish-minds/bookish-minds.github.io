@@ -1,1 +1,1 @@
-# bookish-minds.github.io
+# bookish-mind.github.io
